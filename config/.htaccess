@@ -1,0 +1,6 @@
+# Bảo vệ thư mục config - chặn truy cập trực tiếp
+<Files "*.php">
+    # Chỉ cho phép include từ PHP, không cho truy cập URL trực tiếp
+    Order Deny,Allow
+    Deny from all
+</Files>
